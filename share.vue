@@ -39,7 +39,7 @@ const emit = defineEmits<{
 }>();
 
 const copied = ref(false)
-const checkoutUrl = ref('api.dev.useflik.com/shortener/3WLh6H')
+const checkoutUrl = ref('yourstore.link/c/3WLh6H')
 
 const onClose = () => {
   emit('close');
